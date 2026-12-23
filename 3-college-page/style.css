@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; line-height: 1.6; background: #f4fafc; color: #12323f; }
+h1, h2 { font-family: Georgia, serif; color: #005377; }
+a { color: #006994; }
+header { background: #005377; padding: 24px; text-align: center; }
+header h1 { color: #fff; margin: 0 0 12px; }
+nav a { color: #fff; text-decoration: none; padding: 6px 14px; border-radius: 4px; }
+nav a:hover, nav a:focus { background: #fff; color: #005377; }
+main { max-width: 800px; margin: auto; padding: 24px; }
+.boxes { display: flex; flex-wrap: wrap; gap: 16px; }
+.box { flex: 1 1 200px; padding: 24px; background: #fff; border: 2px solid #006994; border-radius: 8px; }
